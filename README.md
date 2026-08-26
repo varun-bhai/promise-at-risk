@@ -1,3 +1,7 @@
+## Live dashboard
+
+[Open the interactive dashboard](https://varun-bhai.github.io/promise-at-risk/dashboard/)
+
 # Promise at Risk
 
 **An e-commerce operations analytics case study that identifies delivery failures most likely to damage customer trust and expose high-value orders.**
