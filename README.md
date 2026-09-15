@@ -1,6 +1,6 @@
 ## Live dashboard
 
-[Open the interactive dashboard](https://varun-bhai.github.io/promise-at-risk/dashboard/)
+[Open the interactive dashboard](https://varun-bhai.github.io/E-commerce-Delivery-Risk-and-KPI-Analysis./dashboard/)
 
 # Promise at Risk
 
